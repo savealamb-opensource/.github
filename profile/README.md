@@ -4,13 +4,16 @@
 
 I keep my open source work here. Each fork holds the branches I use to investigate issues, test fixes, and send changes back to the original project.
 
-## Featured pull requests
+## Accepted upstream
+
+**T3 Code merged my server performance fix for long conversations.** The change speeds up lookups for completed compactions. The maintainer retained my commits from [my original PR #45842](https://github.com/pingdotgg/t3code/pull/45842) and merged the fix through [upstream PR #45869](https://github.com/pingdotgg/t3code/pull/45869) on November 30, 2026.
+
+## Open pull requests
 
 | Contribution to T3 Code | Pull request |
 | --- | --- |
 | Open desktop pairing links with the installed Linux launcher. | [#45848](https://github.com/pingdotgg/t3code/pull/45848) |
 | Give the hosted browser frame an accessible name so screen reader users can identify it. | [#45845](https://github.com/pingdotgg/t3code/pull/45845) |
-| Speed up lookups for completed compactions in long conversations. | [#45842](https://github.com/pingdotgg/t3code/pull/45842) |
 
 [Browse my upstream pull requests](https://github.com/search?q=is%3Apr+author%3Asavealamb+-org%3Asavealamb-opensource+-user%3Asavealamb&type=pullrequests) · [See merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asavealamb+-org%3Asavealamb-opensource+-user%3Asavealamb&type=pullrequests)
 
